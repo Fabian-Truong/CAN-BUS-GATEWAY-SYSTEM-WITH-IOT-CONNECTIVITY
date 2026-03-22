@@ -1,0 +1,3 @@
+CH340: tx-A3, rx-A2
+biến trở: A1 
+dht11: A0
